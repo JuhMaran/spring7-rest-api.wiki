@@ -1,0 +1,7 @@
+505. [API Documentation as Code](https://github.com/JuhMaran/spring7-rest-api/wiki/505-API-Documentation-as-Code)
+506. [CI/CD Using GitHub Actions for Your API Docs](https://github.com/JuhMaran/spring7-rest-api/wiki/506-CI-CD-Using-GitHub-Actions-for-Your-API-Docs)
+507. [Best Practices with Project Lombok and Spring Boot](url)
+508. [Using GitHub Actions to Build and Test Spring Boot Maven Projects](url)
+509. [Using GitHub Copilot Workspace with Spring Boot](url)
+510. [Using Junie to Create Mermaid Diagrams From Your Project](url)
+511. [Using Junie Followup Prompts](url)
