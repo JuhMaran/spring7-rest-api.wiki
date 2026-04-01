@@ -90,7 +90,7 @@ Nesta aula, veremos:
 
 ### Links
 
-- [[Jember AI OpenAPI Specification (0.0.1)](https://apidocs.jember.ai/)](https://apidocs.jember.ai/)
+- [Jember AI OpenAPI Specification (0.0.1)](https://apidocs.jember.ai/)
 - https://github.com/Redocly/openapi-starter
 
 ### Passo a passo
