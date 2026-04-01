@@ -88,11 +88,6 @@ Nesta aula, veremos:
 - Revisar no Visual Studio
 - Explorar Redocly CLI
 
-### Links
-
-- [Jember AI OpenAPI Specification (0.0.1)](https://apidocs.jember.ai/)
-- https://github.com/Redocly/openapi-starter
-
 ### Passo a passo
 
 1. Criar um repositório a partir do template
